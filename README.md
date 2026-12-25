@@ -40,9 +40,9 @@ NOUN,Case=Gen\|Number=Sing | 590 (1.01\%) | 95 (1.27\%) | 66 (0.91\%) |
 @inproceedings{shatskikh2026ossetic,
   title={Ossetic-COT: Designing a morphologically annotated corpus and morphological analyzer for Ossetic},
   author={Shatskikh, Anna and Sorokin, Alexey},
-  booktitle={Computational Linguistics and Intellectual Technologies. Proceedings of the International Conference “Dialogue 2026”},
-  volume={2026},
-  year={2026}
+  booktitle={Komp'juternaja Lingvistika i Intellektual'nye Tehnologii},
+  year={2026},
+  pages={544-555}
 }
 ```
 # Contact
