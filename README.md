@@ -36,6 +36,7 @@ NUM,Case=Nom\|NumType=Card | 610 (1.05\%) | 63 (0.84\%) | 81 (1.12\%) |
 NOUN,Case=Gen\|Number=Sing | 590 (1.01\%) | 95 (1.27\%) | 66 (0.91\%) |
 
 # References
+The paper is available on [Arxiv](https://arxiv.org/pdf/2607.04895). Cite us:
 ```
 @inproceedings{shatskikh2026ossetic,
   title={Ossetic-COT: Designing a morphologically annotated corpus and morphological analyzer for Ossetic},
